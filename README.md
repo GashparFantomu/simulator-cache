@@ -1,1 +1,2 @@
-# simulator-cache
+# simulator cache mapare directa
+
