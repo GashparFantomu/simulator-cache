@@ -30,54 +30,54 @@
         {
             label1 = new Label();
             simulator_paramaters = new GroupBox();
-            comboBox5 = new ComboBox();
-            comboBox4 = new ComboBox();
-            comboBox3 = new ComboBox();
-            comboBox2 = new ComboBox();
-            comboBox1 = new ComboBox();
+            cbSetRegistri = new ComboBox();
+            cbN_PEN = new ComboBox();
+            cbInstructionBufferSize = new ComboBox();
+            cbIssueRate = new ComboBox();
+            cbFetchRate = new ComboBox();
             label14 = new Label();
             label13 = new Label();
             label12 = new Label();
             label11 = new Label();
             label10 = new Label();
             fetch_rate = new Label();
-            numericUpDown1 = new NumericUpDown();
+            numLatency = new NumericUpDown();
             groupBox1 = new GroupBox();
             biport = new RadioButton();
             uniport = new RadioButton();
             data_cache_parameters = new GroupBox();
-            comboBox9 = new ComboBox();
-            comboBox8 = new ComboBox();
+            cbDataCacheSize = new ComboBox();
+            cbDataCacheBlockSize = new ComboBox();
             label18 = new Label();
             label17 = new Label();
             instruction_cache_parameters = new GroupBox();
             label9 = new Label();
-            comboBox7 = new ComboBox();
-            comboBox6 = new ComboBox();
+            cbInstructionCacheSize = new ComboBox();
+            cbInstructionBacheBlockSize = new ComboBox();
             label16 = new Label();
             label15 = new Label();
             instructions = new GroupBox();
-            textBox4 = new TextBox();
-            textBox3 = new TextBox();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            txtTotal = new TextBox();
+            txtBranch = new TextBox();
+            txtStore = new TextBox();
+            txtLoad = new TextBox();
             label5 = new Label();
             label4 = new Label();
             label3 = new Label();
             label2 = new Label();
             results = new GroupBox();
-            textBox8 = new TextBox();
-            textBox7 = new TextBox();
-            textBox6 = new TextBox();
+            txtTicks = new TextBox();
+            txtIssueRate = new TextBox();
+            txtOneCycle = new TextBox();
             label8 = new Label();
             label7 = new Label();
             label6 = new Label();
             load_file = new Button();
             start_simulation = new Button();
             exit = new Button();
-            textBox5 = new TextBox();
+            loadedFileName = new TextBox();
             simulator_paramaters.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)numLatency).BeginInit();
             groupBox1.SuspendLayout();
             data_cache_parameters.SuspendLayout();
             instruction_cache_parameters.SuspendLayout();
@@ -95,18 +95,18 @@
             // 
             // simulator_paramaters
             // 
-            simulator_paramaters.Controls.Add(comboBox5);
-            simulator_paramaters.Controls.Add(comboBox4);
-            simulator_paramaters.Controls.Add(comboBox3);
-            simulator_paramaters.Controls.Add(comboBox2);
-            simulator_paramaters.Controls.Add(comboBox1);
+            simulator_paramaters.Controls.Add(cbSetRegistri);
+            simulator_paramaters.Controls.Add(cbN_PEN);
+            simulator_paramaters.Controls.Add(cbInstructionBufferSize);
+            simulator_paramaters.Controls.Add(cbIssueRate);
+            simulator_paramaters.Controls.Add(cbFetchRate);
             simulator_paramaters.Controls.Add(label14);
             simulator_paramaters.Controls.Add(label13);
             simulator_paramaters.Controls.Add(label12);
             simulator_paramaters.Controls.Add(label11);
             simulator_paramaters.Controls.Add(label10);
             simulator_paramaters.Controls.Add(fetch_rate);
-            simulator_paramaters.Controls.Add(numericUpDown1);
+            simulator_paramaters.Controls.Add(numLatency);
             simulator_paramaters.Location = new Point(14, 16);
             simulator_paramaters.Margin = new Padding(3, 4, 3, 4);
             simulator_paramaters.Name = "simulator_paramaters";
@@ -116,60 +116,57 @@
             simulator_paramaters.TabStop = false;
             simulator_paramaters.Text = "Parametri Simulator";
             // 
-            // comboBox5
+            // cbSetRegistri
             // 
-            comboBox5.FormattingEnabled = true;
-            comboBox5.Items.AddRange(new object[] { "1", "2", "4", "8" });
-            comboBox5.Location = new Point(203, 193);
-            comboBox5.Name = "comboBox5";
-            comboBox5.Size = new Size(48, 28);
-            comboBox5.TabIndex = 13;
-            comboBox5.Text = "4";
+            cbSetRegistri.FormattingEnabled = true;
+            cbSetRegistri.Items.AddRange(new object[] { "1", "2", "4", "8" });
+            cbSetRegistri.Location = new Point(203, 193);
+            cbSetRegistri.Name = "cbSetRegistri";
+            cbSetRegistri.Size = new Size(48, 28);
+            cbSetRegistri.TabIndex = 13;
+            cbSetRegistri.Text = "4";
             // 
-            // comboBox4
+            // cbN_PEN
             // 
-            comboBox4.FormattingEnabled = true;
-            comboBox4.Items.AddRange(new object[] { "5", "10", "15", "20", "50", "100" });
-            comboBox4.Location = new Point(203, 159);
-            comboBox4.Name = "comboBox4";
-            comboBox4.Size = new Size(48, 28);
-            comboBox4.TabIndex = 12;
-            comboBox4.Text = "10";
+            cbN_PEN.FormattingEnabled = true;
+            cbN_PEN.Items.AddRange(new object[] { "5", "10", "15", "20", "50", "100" });
+            cbN_PEN.Location = new Point(203, 159);
+            cbN_PEN.Name = "cbN_PEN";
+            cbN_PEN.Size = new Size(48, 28);
+            cbN_PEN.TabIndex = 12;
+            cbN_PEN.Text = "10";
             // 
-            // comboBox3
+            // cbInstructionBufferSize
             // 
-            comboBox3.AutoCompleteCustomSource.AddRange(new string[] { "2", "4", "8", "16", "32" });
-            comboBox3.FormattingEnabled = true;
-            comboBox3.Items.AddRange(new object[] { "2", "4", "8", "16", "32" });
-            comboBox3.Location = new Point(203, 90);
-            comboBox3.Name = "comboBox3";
-            comboBox3.Size = new Size(48, 28);
-            comboBox3.TabIndex = 11;
-            comboBox3.Text = "4";
-            comboBox3.SelectedIndexChanged += comboBox3_SelectedIndexChanged;
+            cbInstructionBufferSize.AutoCompleteCustomSource.AddRange(new string[] { "2", "4", "8", "16", "32" });
+            cbInstructionBufferSize.FormattingEnabled = true;
+            cbInstructionBufferSize.Items.AddRange(new object[] { "2", "4", "8", "16", "32" });
+            cbInstructionBufferSize.Location = new Point(203, 90);
+            cbInstructionBufferSize.Name = "cbInstructionBufferSize";
+            cbInstructionBufferSize.Size = new Size(48, 28);
+            cbInstructionBufferSize.TabIndex = 11;
+            cbInstructionBufferSize.Text = "4";
             // 
-            // comboBox2
+            // cbIssueRate
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Items.AddRange(new object[] { "1", "2", "4", "8" });
-            comboBox2.Location = new Point(203, 53);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(48, 28);
-            comboBox2.TabIndex = 10;
-            comboBox2.Text = "2";
-            comboBox2.SelectedIndexChanged += comboBox2_SelectedIndexChanged;
+            cbIssueRate.FormattingEnabled = true;
+            cbIssueRate.Items.AddRange(new object[] { "1", "2", "4", "8" });
+            cbIssueRate.Location = new Point(203, 53);
+            cbIssueRate.Name = "cbIssueRate";
+            cbIssueRate.Size = new Size(48, 28);
+            cbIssueRate.TabIndex = 10;
+            cbIssueRate.Text = "2";
             // 
-            // comboBox1
+            // cbFetchRate
             // 
-            comboBox1.AllowDrop = true;
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "2", "4", "8" });
-            comboBox1.Location = new Point(203, 16);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(48, 28);
-            comboBox1.TabIndex = 9;
-            comboBox1.Text = "4";
-            comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
+            cbFetchRate.AllowDrop = true;
+            cbFetchRate.FormattingEnabled = true;
+            cbFetchRate.Items.AddRange(new object[] { "2", "4", "8" });
+            cbFetchRate.Location = new Point(203, 16);
+            cbFetchRate.Name = "cbFetchRate";
+            cbFetchRate.Size = new Size(48, 28);
+            cbFetchRate.TabIndex = 9;
+            cbFetchRate.Text = "4";
             // 
             // label14
             // 
@@ -215,7 +212,6 @@
             label10.Size = new Size(182, 20);
             label10.TabIndex = 2;
             label10.Text = "Issue Rate Maxim (IRMax):";
-            label10.Click += label10_Click;
             // 
             // fetch_rate
             // 
@@ -226,14 +222,14 @@
             fetch_rate.TabIndex = 1;
             fetch_rate.Text = "Fetch Rate (FR):";
             // 
-            // numericUpDown1
+            // numLatency
             // 
-            numericUpDown1.Location = new Point(203, 125);
-            numericUpDown1.Margin = new Padding(3, 4, 3, 4);
-            numericUpDown1.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(48, 27);
-            numericUpDown1.TabIndex = 0;
+            numLatency.Location = new Point(203, 123);
+            numLatency.Margin = new Padding(3, 4, 3, 4);
+            numLatency.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
+            numLatency.Name = "numLatency";
+            numLatency.Size = new Size(48, 27);
+            numLatency.TabIndex = 0;
             // 
             // groupBox1
             // 
@@ -276,8 +272,8 @@
             // 
             // data_cache_parameters
             // 
-            data_cache_parameters.Controls.Add(comboBox9);
-            data_cache_parameters.Controls.Add(comboBox8);
+            data_cache_parameters.Controls.Add(cbDataCacheSize);
+            data_cache_parameters.Controls.Add(cbDataCacheBlockSize);
             data_cache_parameters.Controls.Add(label18);
             data_cache_parameters.Controls.Add(label17);
             data_cache_parameters.Location = new Point(272, 29);
@@ -289,25 +285,25 @@
             data_cache_parameters.TabStop = false;
             data_cache_parameters.Text = "Data Cache";
             // 
-            // comboBox9
+            // cbDataCacheSize
             // 
-            comboBox9.FormattingEnabled = true;
-            comboBox9.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
-            comboBox9.Location = new Point(141, 69);
-            comboBox9.Name = "comboBox9";
-            comboBox9.Size = new Size(48, 28);
-            comboBox9.TabIndex = 17;
-            comboBox9.Text = "64";
+            cbDataCacheSize.FormattingEnabled = true;
+            cbDataCacheSize.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
+            cbDataCacheSize.Location = new Point(141, 69);
+            cbDataCacheSize.Name = "cbDataCacheSize";
+            cbDataCacheSize.Size = new Size(48, 28);
+            cbDataCacheSize.TabIndex = 17;
+            cbDataCacheSize.Text = "64";
             // 
-            // comboBox8
+            // cbDataCacheBlockSize
             // 
-            comboBox8.FormattingEnabled = true;
-            comboBox8.Items.AddRange(new object[] { "1", "2", "4", "8", "16" });
-            comboBox8.Location = new Point(141, 32);
-            comboBox8.Name = "comboBox8";
-            comboBox8.Size = new Size(48, 28);
-            comboBox8.TabIndex = 16;
-            comboBox8.Text = "4";
+            cbDataCacheBlockSize.FormattingEnabled = true;
+            cbDataCacheBlockSize.Items.AddRange(new object[] { "1", "2", "4", "8", "16" });
+            cbDataCacheBlockSize.Location = new Point(141, 32);
+            cbDataCacheBlockSize.Name = "cbDataCacheBlockSize";
+            cbDataCacheBlockSize.Size = new Size(48, 28);
+            cbDataCacheBlockSize.TabIndex = 16;
+            cbDataCacheBlockSize.Text = "4";
             // 
             // label18
             // 
@@ -330,8 +326,8 @@
             // instruction_cache_parameters
             // 
             instruction_cache_parameters.Controls.Add(label9);
-            instruction_cache_parameters.Controls.Add(comboBox7);
-            instruction_cache_parameters.Controls.Add(comboBox6);
+            instruction_cache_parameters.Controls.Add(cbInstructionCacheSize);
+            instruction_cache_parameters.Controls.Add(cbInstructionBacheBlockSize);
             instruction_cache_parameters.Controls.Add(label16);
             instruction_cache_parameters.Controls.Add(label15);
             instruction_cache_parameters.Location = new Point(7, 29);
@@ -355,27 +351,27 @@
             label9.Text = "FR =";
             label9.UseWaitCursor = true;
             // 
-            // comboBox7
+            // cbInstructionCacheSize
             // 
-            comboBox7.FormattingEnabled = true;
-            comboBox7.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
-            comboBox7.Location = new Point(117, 58);
-            comboBox7.Name = "comboBox7";
-            comboBox7.Size = new Size(48, 28);
-            comboBox7.TabIndex = 15;
-            comboBox7.Text = "64";
-            comboBox7.UseWaitCursor = true;
+            cbInstructionCacheSize.FormattingEnabled = true;
+            cbInstructionCacheSize.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
+            cbInstructionCacheSize.Location = new Point(117, 58);
+            cbInstructionCacheSize.Name = "cbInstructionCacheSize";
+            cbInstructionCacheSize.Size = new Size(48, 28);
+            cbInstructionCacheSize.TabIndex = 15;
+            cbInstructionCacheSize.Text = "64";
+            cbInstructionCacheSize.UseWaitCursor = true;
             // 
-            // comboBox6
+            // cbInstructionBacheBlockSize
             // 
-            comboBox6.FormattingEnabled = true;
-            comboBox6.Items.AddRange(new object[] { "2", "4", "8", "16" });
-            comboBox6.Location = new Point(117, 19);
-            comboBox6.Name = "comboBox6";
-            comboBox6.Size = new Size(48, 28);
-            comboBox6.TabIndex = 14;
-            comboBox6.Text = "4";
-            comboBox6.UseWaitCursor = true;
+            cbInstructionBacheBlockSize.FormattingEnabled = true;
+            cbInstructionBacheBlockSize.Items.AddRange(new object[] { "2", "4", "8", "16" });
+            cbInstructionBacheBlockSize.Location = new Point(117, 19);
+            cbInstructionBacheBlockSize.Name = "cbInstructionBacheBlockSize";
+            cbInstructionBacheBlockSize.Size = new Size(48, 28);
+            cbInstructionBacheBlockSize.TabIndex = 14;
+            cbInstructionBacheBlockSize.Text = "4";
+            cbInstructionBacheBlockSize.UseWaitCursor = true;
             // 
             // label16
             // 
@@ -399,10 +395,10 @@
             // 
             // instructions
             // 
-            instructions.Controls.Add(textBox4);
-            instructions.Controls.Add(textBox3);
-            instructions.Controls.Add(textBox2);
-            instructions.Controls.Add(textBox1);
+            instructions.Controls.Add(txtTotal);
+            instructions.Controls.Add(txtBranch);
+            instructions.Controls.Add(txtStore);
+            instructions.Controls.Add(txtLoad);
             instructions.Controls.Add(label5);
             instructions.Controls.Add(label4);
             instructions.Controls.Add(label3);
@@ -416,37 +412,37 @@
             instructions.TabStop = false;
             instructions.Text = "Instructiuni";
             // 
-            // textBox4
+            // txtTotal
             // 
-            textBox4.Location = new Point(94, 204);
-            textBox4.Margin = new Padding(3, 4, 3, 4);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(114, 27);
-            textBox4.TabIndex = 6;
+            txtTotal.Location = new Point(94, 204);
+            txtTotal.Margin = new Padding(3, 4, 3, 4);
+            txtTotal.Name = "txtTotal";
+            txtTotal.Size = new Size(114, 27);
+            txtTotal.TabIndex = 6;
             // 
-            // textBox3
+            // txtBranch
             // 
-            textBox3.Location = new Point(95, 157);
-            textBox3.Margin = new Padding(3, 4, 3, 4);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(114, 27);
-            textBox3.TabIndex = 5;
+            txtBranch.Location = new Point(95, 157);
+            txtBranch.Margin = new Padding(3, 4, 3, 4);
+            txtBranch.Name = "txtBranch";
+            txtBranch.Size = new Size(114, 27);
+            txtBranch.TabIndex = 5;
             // 
-            // textBox2
+            // txtStore
             // 
-            textBox2.Location = new Point(93, 105);
-            textBox2.Margin = new Padding(3, 4, 3, 4);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(114, 27);
-            textBox2.TabIndex = 4;
+            txtStore.Location = new Point(93, 105);
+            txtStore.Margin = new Padding(3, 4, 3, 4);
+            txtStore.Name = "txtStore";
+            txtStore.Size = new Size(114, 27);
+            txtStore.TabIndex = 4;
             // 
-            // textBox1
+            // txtLoad
             // 
-            textBox1.Location = new Point(96, 48);
-            textBox1.Margin = new Padding(3, 4, 3, 4);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(114, 27);
-            textBox1.TabIndex = 0;
+            txtLoad.Location = new Point(96, 48);
+            txtLoad.Margin = new Padding(3, 4, 3, 4);
+            txtLoad.Name = "txtLoad";
+            txtLoad.Size = new Size(114, 27);
+            txtLoad.TabIndex = 0;
             // 
             // label5
             // 
@@ -486,9 +482,9 @@
             // 
             // results
             // 
-            results.Controls.Add(textBox8);
-            results.Controls.Add(textBox7);
-            results.Controls.Add(textBox6);
+            results.Controls.Add(txtTicks);
+            results.Controls.Add(txtIssueRate);
+            results.Controls.Add(txtOneCycle);
             results.Controls.Add(label8);
             results.Controls.Add(label7);
             results.Controls.Add(label6);
@@ -501,29 +497,29 @@
             results.TabStop = false;
             results.Text = "Rezultate";
             // 
-            // textBox8
+            // txtTicks
             // 
-            textBox8.Location = new Point(139, 176);
-            textBox8.Margin = new Padding(3, 4, 3, 4);
-            textBox8.Name = "textBox8";
-            textBox8.Size = new Size(114, 27);
-            textBox8.TabIndex = 5;
+            txtTicks.Location = new Point(139, 176);
+            txtTicks.Margin = new Padding(3, 4, 3, 4);
+            txtTicks.Name = "txtTicks";
+            txtTicks.Size = new Size(114, 27);
+            txtTicks.TabIndex = 5;
             // 
-            // textBox7
+            // txtIssueRate
             // 
-            textBox7.Location = new Point(141, 124);
-            textBox7.Margin = new Padding(3, 4, 3, 4);
-            textBox7.Name = "textBox7";
-            textBox7.Size = new Size(114, 27);
-            textBox7.TabIndex = 4;
+            txtIssueRate.Location = new Point(141, 124);
+            txtIssueRate.Margin = new Padding(3, 4, 3, 4);
+            txtIssueRate.Name = "txtIssueRate";
+            txtIssueRate.Size = new Size(114, 27);
+            txtIssueRate.TabIndex = 4;
             // 
-            // textBox6
+            // txtOneCycle
             // 
-            textBox6.Location = new Point(139, 68);
-            textBox6.Margin = new Padding(3, 4, 3, 4);
-            textBox6.Name = "textBox6";
-            textBox6.Size = new Size(114, 27);
-            textBox6.TabIndex = 3;
+            txtOneCycle.Location = new Point(139, 68);
+            txtOneCycle.Margin = new Padding(3, 4, 3, 4);
+            txtOneCycle.Name = "txtOneCycle";
+            txtOneCycle.Size = new Size(114, 27);
+            txtOneCycle.TabIndex = 3;
             // 
             // label8
             // 
@@ -582,20 +578,20 @@
             exit.Text = "Exit";
             exit.UseVisualStyleBackColor = true;
             // 
-            // textBox5
+            // loadedFileName
             // 
-            textBox5.Location = new Point(21, 365);
-            textBox5.Margin = new Padding(3, 4, 3, 4);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(114, 27);
-            textBox5.TabIndex = 8;
+            loadedFileName.Location = new Point(21, 365);
+            loadedFileName.Margin = new Padding(3, 4, 3, 4);
+            loadedFileName.Name = "loadedFileName";
+            loadedFileName.Size = new Size(114, 27);
+            loadedFileName.TabIndex = 8;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(852, 627);
-            Controls.Add(textBox5);
+            Controls.Add(loadedFileName);
             Controls.Add(exit);
             Controls.Add(start_simulation);
             Controls.Add(load_file);
@@ -609,7 +605,7 @@
             Text = "Simulator Cache";
             simulator_paramaters.ResumeLayout(false);
             simulator_paramaters.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)numLatency).EndInit();
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             data_cache_parameters.ResumeLayout(false);
@@ -636,7 +632,7 @@
         private Button load_file;
         private RadioButton biport;
         private RadioButton uniport;
-        private TextBox textBox1;
+        private TextBox txtLoad;
         private Label label5;
         private Label label4;
         private Label label3;
@@ -646,14 +642,14 @@
         private Label label6;
         private Button start_simulation;
         private Button exit;
-        private NumericUpDown numericUpDown1;
-        private TextBox textBox4;
-        private TextBox textBox3;
-        private TextBox textBox2;
-        private TextBox textBox8;
-        private TextBox textBox7;
-        private TextBox textBox6;
-        private TextBox textBox5;
+        private NumericUpDown numLatency;
+        private TextBox txtTotal;
+        private TextBox txtBranch;
+        private TextBox txtStore;
+        private TextBox txtTicks;
+        private TextBox txtIssueRate;
+        private TextBox txtOneCycle;
+        private TextBox loadedFileName;
         private Label label14;
         private Label label13;
         private Label label12;
@@ -664,15 +660,15 @@
         private Label label17;
         private Label label16;
         private Label label15;
-        private ComboBox comboBox5;
-        private ComboBox comboBox4;
-        private ComboBox comboBox3;
-        private ComboBox comboBox2;
-        private ComboBox comboBox1;
-        private ComboBox comboBox9;
-        private ComboBox comboBox8;
-        private ComboBox comboBox7;
-        private ComboBox comboBox6;
+        private ComboBox cbSetRegistri;
+        private ComboBox cbN_PEN;
+        private ComboBox cbInstructionBufferSize;
+        private ComboBox cbIssueRate;
+        private ComboBox cbFetchRate;
+        private ComboBox cbDataCacheSize;
+        private ComboBox cbDataCacheBlockSize;
+        private ComboBox cbInstructionCacheSize;
+        private ComboBox cbInstructionBacheBlockSize;
         private Label label9;
     }
 }
