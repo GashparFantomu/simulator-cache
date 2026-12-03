@@ -53,7 +53,7 @@
             instruction_cache_parameters = new GroupBox();
             label9 = new Label();
             cbInstructionCacheSize = new ComboBox();
-            cbInstructionBacheBlockSize = new ComboBox();
+            cbInstructionCacheBlockSize = new ComboBox();
             label16 = new Label();
             label15 = new Label();
             instructions = new GroupBox();
@@ -230,6 +230,7 @@
             numLatency.Name = "numLatency";
             numLatency.Size = new Size(48, 27);
             numLatency.TabIndex = 0;
+            numLatency.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // groupBox1
             // 
@@ -254,13 +255,13 @@
             biport.Name = "biport";
             biport.Size = new Size(71, 24);
             biport.TabIndex = 3;
-            biport.TabStop = true;
             biport.Text = "Biport";
             biport.UseVisualStyleBackColor = true;
             // 
             // uniport
             // 
             uniport.AutoSize = true;
+            uniport.Checked = true;
             uniport.Location = new Point(14, 176);
             uniport.Margin = new Padding(3, 4, 3, 4);
             uniport.Name = "uniport";
@@ -327,7 +328,7 @@
             // 
             instruction_cache_parameters.Controls.Add(label9);
             instruction_cache_parameters.Controls.Add(cbInstructionCacheSize);
-            instruction_cache_parameters.Controls.Add(cbInstructionBacheBlockSize);
+            instruction_cache_parameters.Controls.Add(cbInstructionCacheBlockSize);
             instruction_cache_parameters.Controls.Add(label16);
             instruction_cache_parameters.Controls.Add(label15);
             instruction_cache_parameters.Location = new Point(7, 29);
@@ -362,16 +363,16 @@
             cbInstructionCacheSize.Text = "64";
             cbInstructionCacheSize.UseWaitCursor = true;
             // 
-            // cbInstructionBacheBlockSize
+            // cbInstructionCacheBlockSize
             // 
-            cbInstructionBacheBlockSize.FormattingEnabled = true;
-            cbInstructionBacheBlockSize.Items.AddRange(new object[] { "2", "4", "8", "16" });
-            cbInstructionBacheBlockSize.Location = new Point(117, 19);
-            cbInstructionBacheBlockSize.Name = "cbInstructionBacheBlockSize";
-            cbInstructionBacheBlockSize.Size = new Size(48, 28);
-            cbInstructionBacheBlockSize.TabIndex = 14;
-            cbInstructionBacheBlockSize.Text = "4";
-            cbInstructionBacheBlockSize.UseWaitCursor = true;
+            cbInstructionCacheBlockSize.Enabled = false;
+            cbInstructionCacheBlockSize.FormattingEnabled = true;
+            cbInstructionCacheBlockSize.Items.AddRange(new object[] { "2", "4", "8", "16" });
+            cbInstructionCacheBlockSize.Location = new Point(117, 19);
+            cbInstructionCacheBlockSize.Name = "cbInstructionCacheBlockSize";
+            cbInstructionCacheBlockSize.Size = new Size(48, 28);
+            cbInstructionCacheBlockSize.TabIndex = 14;
+            cbInstructionCacheBlockSize.UseWaitCursor = true;
             // 
             // label16
             // 
@@ -417,6 +418,7 @@
             txtTotal.Location = new Point(94, 204);
             txtTotal.Margin = new Padding(3, 4, 3, 4);
             txtTotal.Name = "txtTotal";
+            txtTotal.ReadOnly = true;
             txtTotal.Size = new Size(114, 27);
             txtTotal.TabIndex = 6;
             // 
@@ -425,14 +427,16 @@
             txtBranch.Location = new Point(95, 157);
             txtBranch.Margin = new Padding(3, 4, 3, 4);
             txtBranch.Name = "txtBranch";
+            txtBranch.ReadOnly = true;
             txtBranch.Size = new Size(114, 27);
             txtBranch.TabIndex = 5;
             // 
             // txtStore
             // 
-            txtStore.Location = new Point(93, 105);
+            txtStore.Location = new Point(96, 102);
             txtStore.Margin = new Padding(3, 4, 3, 4);
             txtStore.Name = "txtStore";
+            txtStore.ReadOnly = true;
             txtStore.Size = new Size(114, 27);
             txtStore.TabIndex = 4;
             // 
@@ -441,6 +445,7 @@
             txtLoad.Location = new Point(96, 48);
             txtLoad.Margin = new Padding(3, 4, 3, 4);
             txtLoad.Name = "txtLoad";
+            txtLoad.ReadOnly = true;
             txtLoad.Size = new Size(114, 27);
             txtLoad.TabIndex = 0;
             // 
@@ -502,6 +507,7 @@
             txtTicks.Location = new Point(139, 176);
             txtTicks.Margin = new Padding(3, 4, 3, 4);
             txtTicks.Name = "txtTicks";
+            txtTicks.ReadOnly = true;
             txtTicks.Size = new Size(114, 27);
             txtTicks.TabIndex = 5;
             // 
@@ -510,6 +516,7 @@
             txtIssueRate.Location = new Point(141, 124);
             txtIssueRate.Margin = new Padding(3, 4, 3, 4);
             txtIssueRate.Name = "txtIssueRate";
+            txtIssueRate.ReadOnly = true;
             txtIssueRate.Size = new Size(114, 27);
             txtIssueRate.TabIndex = 4;
             // 
@@ -518,6 +525,7 @@
             txtOneCycle.Location = new Point(139, 68);
             txtOneCycle.Margin = new Padding(3, 4, 3, 4);
             txtOneCycle.Name = "txtOneCycle";
+            txtOneCycle.ReadOnly = true;
             txtOneCycle.Size = new Size(114, 27);
             txtOneCycle.TabIndex = 3;
             // 
@@ -583,6 +591,7 @@
             loadedFileName.Location = new Point(21, 365);
             loadedFileName.Margin = new Padding(3, 4, 3, 4);
             loadedFileName.Name = "loadedFileName";
+            loadedFileName.ReadOnly = true;
             loadedFileName.Size = new Size(114, 27);
             loadedFileName.TabIndex = 8;
             // 
@@ -668,7 +677,7 @@
         private ComboBox cbDataCacheSize;
         private ComboBox cbDataCacheBlockSize;
         private ComboBox cbInstructionCacheSize;
-        private ComboBox cbInstructionBacheBlockSize;
+        private ComboBox cbInstructionCacheBlockSize;
         private Label label9;
     }
 }
