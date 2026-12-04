@@ -551,6 +551,7 @@
             load_file.TabIndex = 5;
             load_file.Text = "Alege Fisier";
             load_file.UseVisualStyleBackColor = true;
+            load_file.Click += load_file_Click;
             // 
             // start_simulation
             // 
