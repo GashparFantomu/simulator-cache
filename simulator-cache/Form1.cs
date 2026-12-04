@@ -47,14 +47,39 @@ namespace simulator_cache
         {
             readSimulationParameters();
 
-            //asta doar iti face un popup care iti zice ce parametrii ai setat, ca sa vezi daca ii citeste corect
-            //e temporar tho, o sa fie inlocuit cu logica de simulare (de aici dam drumnul la simulare), nu o sa iti mai dea popup-ul ala
             MessageBox.Show("parametrii: FR = " + parametriSimulare.FetchRate + ", SizeIC = " + parametriSimulare.SizeIC);
         }
 
         private void exit_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        private void load_file_Click(object sender, EventArgs e)
+        {
+            String filename = "";
+            try 
+            {
+                OpenFileDialog openFileDialog = new OpenFileDialog();
+                if (openFileDialog.ShowDialog() == DialogResult.OK)
+                {
+                    filename = openFileDialog.FileName;
+                }
+                StreamReader traceReader = new StreamReader(openFileDialog.FileName);
+                
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error loading the file, here's the error: " + ex.Message);
+            }
+            finally
+            {
+                filename = filename.Split('\\').Last(); //inainte imi arata calea completa catre fisier si nu incapea in label
+                //acu taie acel string si imi arata doar numele fisierului
+                MessageBox.Show("File loaded: " + filename);
+                loadedFileName.Text = filename;
+            }
+
         }
     }
 }
