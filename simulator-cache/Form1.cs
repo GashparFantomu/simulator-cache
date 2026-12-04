@@ -54,7 +54,7 @@ namespace simulator_cache
 
         private void exit_Click(object sender, EventArgs e)
         {
-
+            exit_Click(sender, e);
         }
     }
 }
