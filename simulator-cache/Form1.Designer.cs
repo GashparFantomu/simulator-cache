@@ -88,9 +88,9 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(45, 40);
+            label1.Location = new Point(39, 30);
             label1.Name = "label1";
-            label1.Size = new Size(0, 20);
+            label1.Size = new Size(0, 15);
             label1.TabIndex = 0;
             // 
             // simulator_paramaters
@@ -107,11 +107,9 @@
             simulator_paramaters.Controls.Add(label10);
             simulator_paramaters.Controls.Add(fetch_rate);
             simulator_paramaters.Controls.Add(numLatency);
-            simulator_paramaters.Location = new Point(14, 16);
-            simulator_paramaters.Margin = new Padding(3, 4, 3, 4);
+            simulator_paramaters.Location = new Point(12, 12);
             simulator_paramaters.Name = "simulator_paramaters";
-            simulator_paramaters.Padding = new Padding(3, 4, 3, 4);
-            simulator_paramaters.Size = new Size(270, 267);
+            simulator_paramaters.Size = new Size(236, 200);
             simulator_paramaters.TabIndex = 1;
             simulator_paramaters.TabStop = false;
             simulator_paramaters.Text = "Parametri Simulator";
@@ -120,9 +118,10 @@
             // 
             cbSetRegistri.FormattingEnabled = true;
             cbSetRegistri.Items.AddRange(new object[] { "1", "2", "4", "8" });
-            cbSetRegistri.Location = new Point(203, 193);
+            cbSetRegistri.Location = new Point(178, 145);
+            cbSetRegistri.Margin = new Padding(3, 2, 3, 2);
             cbSetRegistri.Name = "cbSetRegistri";
-            cbSetRegistri.Size = new Size(48, 28);
+            cbSetRegistri.Size = new Size(42, 23);
             cbSetRegistri.TabIndex = 13;
             cbSetRegistri.Text = "4";
             // 
@@ -130,9 +129,10 @@
             // 
             cbN_PEN.FormattingEnabled = true;
             cbN_PEN.Items.AddRange(new object[] { "5", "10", "15", "20", "50", "100" });
-            cbN_PEN.Location = new Point(203, 159);
+            cbN_PEN.Location = new Point(178, 119);
+            cbN_PEN.Margin = new Padding(3, 2, 3, 2);
             cbN_PEN.Name = "cbN_PEN";
-            cbN_PEN.Size = new Size(48, 28);
+            cbN_PEN.Size = new Size(42, 23);
             cbN_PEN.TabIndex = 12;
             cbN_PEN.Text = "10";
             // 
@@ -141,9 +141,10 @@
             cbInstructionBufferSize.AutoCompleteCustomSource.AddRange(new string[] { "2", "4", "8", "16", "32" });
             cbInstructionBufferSize.FormattingEnabled = true;
             cbInstructionBufferSize.Items.AddRange(new object[] { "2", "4", "8", "16", "32" });
-            cbInstructionBufferSize.Location = new Point(203, 90);
+            cbInstructionBufferSize.Location = new Point(178, 68);
+            cbInstructionBufferSize.Margin = new Padding(3, 2, 3, 2);
             cbInstructionBufferSize.Name = "cbInstructionBufferSize";
-            cbInstructionBufferSize.Size = new Size(48, 28);
+            cbInstructionBufferSize.Size = new Size(42, 23);
             cbInstructionBufferSize.TabIndex = 11;
             cbInstructionBufferSize.Text = "4";
             // 
@@ -151,9 +152,10 @@
             // 
             cbIssueRate.FormattingEnabled = true;
             cbIssueRate.Items.AddRange(new object[] { "1", "2", "4", "8" });
-            cbIssueRate.Location = new Point(203, 53);
+            cbIssueRate.Location = new Point(178, 40);
+            cbIssueRate.Margin = new Padding(3, 2, 3, 2);
             cbIssueRate.Name = "cbIssueRate";
-            cbIssueRate.Size = new Size(48, 28);
+            cbIssueRate.Size = new Size(42, 23);
             cbIssueRate.TabIndex = 10;
             cbIssueRate.Text = "2";
             // 
@@ -162,73 +164,73 @@
             cbFetchRate.AllowDrop = true;
             cbFetchRate.FormattingEnabled = true;
             cbFetchRate.Items.AddRange(new object[] { "2", "4", "8" });
-            cbFetchRate.Location = new Point(203, 16);
+            cbFetchRate.Location = new Point(178, 12);
+            cbFetchRate.Margin = new Padding(3, 2, 3, 2);
             cbFetchRate.Name = "cbFetchRate";
-            cbFetchRate.Size = new Size(48, 28);
+            cbFetchRate.Size = new Size(42, 23);
             cbFetchRate.TabIndex = 9;
             cbFetchRate.Text = "4";
             // 
             // label14
             // 
             label14.AutoSize = true;
-            label14.Location = new Point(7, 193);
+            label14.Location = new Point(6, 145);
             label14.Name = "label14";
-            label14.Size = new Size(106, 20);
+            label14.Size = new Size(84, 15);
             label14.TabIndex = 6;
             label14.Text = "Nr. SetRegistri:";
             // 
             // label13
             // 
             label13.AutoSize = true;
-            label13.Location = new Point(2, 159);
+            label13.Location = new Point(2, 119);
             label13.Name = "label13";
-            label13.Size = new Size(157, 20);
+            label13.Size = new Size(128, 15);
             label13.TabIndex = 5;
             label13.Text = "N_PEN (miss in cache):";
             // 
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(2, 125);
+            label12.Location = new Point(2, 94);
             label12.Name = "label12";
-            label12.Size = new Size(173, 20);
+            label12.Size = new Size(139, 15);
             label12.TabIndex = 4;
             label12.Text = "Latenta (for hit in cache):";
             // 
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(2, 90);
+            label11.Location = new Point(2, 68);
             label11.Name = "label11";
-            label11.Size = new Size(195, 20);
+            label11.Size = new Size(155, 15);
             label11.TabIndex = 3;
             label11.Text = "Instruction Buffer SIze (IBS): ";
             // 
             // label10
             // 
             label10.AutoSize = true;
-            label10.Location = new Point(4, 56);
+            label10.Location = new Point(4, 42);
             label10.Name = "label10";
-            label10.Size = new Size(182, 20);
+            label10.Size = new Size(146, 15);
             label10.TabIndex = 2;
             label10.Text = "Issue Rate Maxim (IRMax):";
             // 
             // fetch_rate
             // 
             fetch_rate.AutoSize = true;
-            fetch_rate.Location = new Point(6, 24);
+            fetch_rate.Location = new Point(5, 18);
             fetch_rate.Name = "fetch_rate";
-            fetch_rate.Size = new Size(111, 20);
+            fetch_rate.Size = new Size(89, 15);
             fetch_rate.TabIndex = 1;
             fetch_rate.Text = "Fetch Rate (FR):";
             // 
             // numLatency
             // 
-            numLatency.Location = new Point(203, 123);
-            numLatency.Margin = new Padding(3, 4, 3, 4);
+            numLatency.Location = new Point(178, 92);
             numLatency.Maximum = new decimal(new int[] { 10, 0, 0, 0 });
             numLatency.Name = "numLatency";
-            numLatency.Size = new Size(48, 27);
+            numLatency.Size = new Size(42, 23);
             numLatency.TabIndex = 0;
             numLatency.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
@@ -238,11 +240,9 @@
             groupBox1.Controls.Add(uniport);
             groupBox1.Controls.Add(data_cache_parameters);
             groupBox1.Controls.Add(instruction_cache_parameters);
-            groupBox1.Location = new Point(290, 16);
-            groupBox1.Margin = new Padding(3, 4, 3, 4);
+            groupBox1.Location = new Point(254, 12);
             groupBox1.Name = "groupBox1";
-            groupBox1.Padding = new Padding(3, 4, 3, 4);
-            groupBox1.Size = new Size(542, 267);
+            groupBox1.Size = new Size(474, 200);
             groupBox1.TabIndex = 2;
             groupBox1.TabStop = false;
             groupBox1.Text = "Parametri Cache (Mapare Directa)";
@@ -250,10 +250,9 @@
             // biport
             // 
             biport.AutoSize = true;
-            biport.Location = new Point(14, 209);
-            biport.Margin = new Padding(3, 4, 3, 4);
+            biport.Location = new Point(12, 157);
             biport.Name = "biport";
-            biport.Size = new Size(71, 24);
+            biport.Size = new Size(57, 19);
             biport.TabIndex = 3;
             biport.Text = "Biport";
             biport.UseVisualStyleBackColor = true;
@@ -262,10 +261,9 @@
             // 
             uniport.AutoSize = true;
             uniport.Checked = true;
-            uniport.Location = new Point(14, 176);
-            uniport.Margin = new Padding(3, 4, 3, 4);
+            uniport.Location = new Point(12, 132);
             uniport.Name = "uniport";
-            uniport.Size = new Size(80, 24);
+            uniport.Size = new Size(65, 19);
             uniport.TabIndex = 2;
             uniport.TabStop = true;
             uniport.Text = "Uniport";
@@ -277,11 +275,9 @@
             data_cache_parameters.Controls.Add(cbDataCacheBlockSize);
             data_cache_parameters.Controls.Add(label18);
             data_cache_parameters.Controls.Add(label17);
-            data_cache_parameters.Location = new Point(272, 29);
-            data_cache_parameters.Margin = new Padding(3, 4, 3, 4);
+            data_cache_parameters.Location = new Point(238, 22);
             data_cache_parameters.Name = "data_cache_parameters";
-            data_cache_parameters.Padding = new Padding(3, 4, 3, 4);
-            data_cache_parameters.Size = new Size(263, 133);
+            data_cache_parameters.Size = new Size(230, 100);
             data_cache_parameters.TabIndex = 1;
             data_cache_parameters.TabStop = false;
             data_cache_parameters.Text = "Data Cache";
@@ -290,9 +286,10 @@
             // 
             cbDataCacheSize.FormattingEnabled = true;
             cbDataCacheSize.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
-            cbDataCacheSize.Location = new Point(141, 69);
+            cbDataCacheSize.Location = new Point(123, 52);
+            cbDataCacheSize.Margin = new Padding(3, 2, 3, 2);
             cbDataCacheSize.Name = "cbDataCacheSize";
-            cbDataCacheSize.Size = new Size(48, 28);
+            cbDataCacheSize.Size = new Size(42, 23);
             cbDataCacheSize.TabIndex = 17;
             cbDataCacheSize.Text = "64";
             // 
@@ -300,27 +297,28 @@
             // 
             cbDataCacheBlockSize.FormattingEnabled = true;
             cbDataCacheBlockSize.Items.AddRange(new object[] { "1", "2", "4", "8", "16" });
-            cbDataCacheBlockSize.Location = new Point(141, 32);
+            cbDataCacheBlockSize.Location = new Point(123, 24);
+            cbDataCacheBlockSize.Margin = new Padding(3, 2, 3, 2);
             cbDataCacheBlockSize.Name = "cbDataCacheBlockSize";
-            cbDataCacheBlockSize.Size = new Size(48, 28);
+            cbDataCacheBlockSize.Size = new Size(42, 23);
             cbDataCacheBlockSize.TabIndex = 16;
             cbDataCacheBlockSize.Text = "4";
             // 
             // label18
             // 
             label18.AutoSize = true;
-            label18.Location = new Point(26, 69);
+            label18.Location = new Point(23, 52);
             label18.Name = "label18";
-            label18.Size = new Size(62, 20);
+            label18.Size = new Size(48, 15);
             label18.TabIndex = 1;
             label18.Text = "Size_DC";
             // 
             // label17
             // 
             label17.AutoSize = true;
-            label17.Location = new Point(22, 32);
+            label17.Location = new Point(19, 24);
             label17.Name = "label17";
-            label17.Size = new Size(79, 20);
+            label17.Size = new Size(62, 15);
             label17.TabIndex = 0;
             label17.Text = "Block Size:";
             // 
@@ -331,11 +329,9 @@
             instruction_cache_parameters.Controls.Add(cbInstructionCacheBlockSize);
             instruction_cache_parameters.Controls.Add(label16);
             instruction_cache_parameters.Controls.Add(label15);
-            instruction_cache_parameters.Location = new Point(7, 29);
-            instruction_cache_parameters.Margin = new Padding(3, 4, 3, 4);
+            instruction_cache_parameters.Location = new Point(6, 22);
             instruction_cache_parameters.Name = "instruction_cache_parameters";
-            instruction_cache_parameters.Padding = new Padding(3, 4, 3, 4);
-            instruction_cache_parameters.Size = new Size(258, 133);
+            instruction_cache_parameters.Size = new Size(226, 100);
             instruction_cache_parameters.TabIndex = 0;
             instruction_cache_parameters.TabStop = false;
             instruction_cache_parameters.Text = "Instruction Cache";
@@ -344,10 +340,10 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(171, 24);
+            label9.Location = new Point(150, 18);
             label9.Name = "label9";
             label9.RightToLeft = RightToLeft.Yes;
-            label9.Size = new Size(39, 20);
+            label9.Size = new Size(31, 15);
             label9.TabIndex = 16;
             label9.Text = "FR =";
             label9.UseWaitCursor = true;
@@ -356,9 +352,10 @@
             // 
             cbInstructionCacheSize.FormattingEnabled = true;
             cbInstructionCacheSize.Items.AddRange(new object[] { "16", "32", "64", "128", "256", "512", "1024" });
-            cbInstructionCacheSize.Location = new Point(117, 58);
+            cbInstructionCacheSize.Location = new Point(102, 44);
+            cbInstructionCacheSize.Margin = new Padding(3, 2, 3, 2);
             cbInstructionCacheSize.Name = "cbInstructionCacheSize";
-            cbInstructionCacheSize.Size = new Size(48, 28);
+            cbInstructionCacheSize.Size = new Size(42, 23);
             cbInstructionCacheSize.TabIndex = 15;
             cbInstructionCacheSize.Text = "64";
             cbInstructionCacheSize.UseWaitCursor = true;
@@ -368,18 +365,19 @@
             cbInstructionCacheBlockSize.Enabled = false;
             cbInstructionCacheBlockSize.FormattingEnabled = true;
             cbInstructionCacheBlockSize.Items.AddRange(new object[] { "2", "4", "8", "16" });
-            cbInstructionCacheBlockSize.Location = new Point(117, 19);
+            cbInstructionCacheBlockSize.Location = new Point(102, 14);
+            cbInstructionCacheBlockSize.Margin = new Padding(3, 2, 3, 2);
             cbInstructionCacheBlockSize.Name = "cbInstructionCacheBlockSize";
-            cbInstructionCacheBlockSize.Size = new Size(48, 28);
+            cbInstructionCacheBlockSize.Size = new Size(42, 23);
             cbInstructionCacheBlockSize.TabIndex = 14;
             cbInstructionCacheBlockSize.UseWaitCursor = true;
             // 
             // label16
             // 
             label16.AutoSize = true;
-            label16.Location = new Point(23, 58);
+            label16.Location = new Point(20, 44);
             label16.Name = "label16";
-            label16.Size = new Size(55, 20);
+            label16.Size = new Size(43, 15);
             label16.TabIndex = 1;
             label16.Text = "Size_IC";
             label16.UseWaitCursor = true;
@@ -387,9 +385,9 @@
             // label15
             // 
             label15.AutoSize = true;
-            label15.Location = new Point(17, 24);
+            label15.Location = new Point(15, 18);
             label15.Name = "label15";
-            label15.Size = new Size(76, 20);
+            label15.Size = new Size(59, 15);
             label15.TabIndex = 0;
             label15.Text = "Block SIze";
             label15.UseWaitCursor = true;
@@ -404,84 +402,78 @@
             instructions.Controls.Add(label4);
             instructions.Controls.Add(label3);
             instructions.Controls.Add(label2);
-            instructions.Location = new Point(294, 303);
-            instructions.Margin = new Padding(3, 4, 3, 4);
+            instructions.Location = new Point(257, 227);
             instructions.Name = "instructions";
-            instructions.Padding = new Padding(3, 4, 3, 4);
-            instructions.Size = new Size(262, 275);
+            instructions.Size = new Size(229, 206);
             instructions.TabIndex = 3;
             instructions.TabStop = false;
             instructions.Text = "Instructiuni";
             // 
             // txtTotal
             // 
-            txtTotal.Location = new Point(94, 204);
-            txtTotal.Margin = new Padding(3, 4, 3, 4);
+            txtTotal.Location = new Point(82, 153);
             txtTotal.Name = "txtTotal";
             txtTotal.ReadOnly = true;
-            txtTotal.Size = new Size(114, 27);
+            txtTotal.Size = new Size(100, 23);
             txtTotal.TabIndex = 6;
             // 
             // txtBranch
             // 
-            txtBranch.Location = new Point(95, 157);
-            txtBranch.Margin = new Padding(3, 4, 3, 4);
+            txtBranch.Location = new Point(83, 118);
             txtBranch.Name = "txtBranch";
             txtBranch.ReadOnly = true;
-            txtBranch.Size = new Size(114, 27);
+            txtBranch.Size = new Size(100, 23);
             txtBranch.TabIndex = 5;
             // 
             // txtStore
             // 
-            txtStore.Location = new Point(96, 102);
-            txtStore.Margin = new Padding(3, 4, 3, 4);
+            txtStore.Location = new Point(84, 76);
             txtStore.Name = "txtStore";
             txtStore.ReadOnly = true;
-            txtStore.Size = new Size(114, 27);
+            txtStore.Size = new Size(100, 23);
             txtStore.TabIndex = 4;
             // 
             // txtLoad
             // 
-            txtLoad.Location = new Point(96, 48);
-            txtLoad.Margin = new Padding(3, 4, 3, 4);
+            txtLoad.Location = new Point(84, 36);
             txtLoad.Name = "txtLoad";
             txtLoad.ReadOnly = true;
-            txtLoad.Size = new Size(114, 27);
+            txtLoad.Size = new Size(100, 23);
             txtLoad.TabIndex = 0;
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(21, 204);
+            label5.Location = new Point(18, 153);
             label5.Name = "label5";
-            label5.Size = new Size(45, 20);
+            label5.Size = new Size(35, 15);
             label5.TabIndex = 3;
             label5.Text = "Total:";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(20, 157);
+            label4.Location = new Point(18, 118);
             label4.Name = "label4";
-            label4.Size = new Size(57, 20);
+            label4.Size = new Size(47, 15);
             label4.TabIndex = 2;
             label4.Text = "Branch:";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(21, 105);
+            label3.Location = new Point(18, 79);
             label3.Name = "label3";
-            label3.Size = new Size(47, 20);
+            label3.Size = new Size(37, 15);
             label3.TabIndex = 1;
             label3.Text = "Store:";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(21, 52);
+            label2.Location = new Point(18, 39);
             label2.Name = "label2";
-            label2.Size = new Size(45, 20);
+            label2.Size = new Size(36, 15);
             label2.TabIndex = 0;
             label2.Text = "Load:";
             // 
@@ -493,113 +485,105 @@
             results.Controls.Add(label8);
             results.Controls.Add(label7);
             results.Controls.Add(label6);
-            results.Location = new Point(562, 303);
-            results.Margin = new Padding(3, 4, 3, 4);
+            results.Location = new Point(492, 227);
             results.Name = "results";
-            results.Padding = new Padding(3, 4, 3, 4);
-            results.Size = new Size(270, 275);
+            results.Size = new Size(236, 206);
             results.TabIndex = 4;
             results.TabStop = false;
             results.Text = "Rezultate";
             // 
             // txtTicks
             // 
-            txtTicks.Location = new Point(139, 176);
-            txtTicks.Margin = new Padding(3, 4, 3, 4);
+            txtTicks.Location = new Point(122, 132);
             txtTicks.Name = "txtTicks";
             txtTicks.ReadOnly = true;
-            txtTicks.Size = new Size(114, 27);
+            txtTicks.Size = new Size(100, 23);
             txtTicks.TabIndex = 5;
             // 
             // txtIssueRate
             // 
-            txtIssueRate.Location = new Point(141, 124);
-            txtIssueRate.Margin = new Padding(3, 4, 3, 4);
+            txtIssueRate.Location = new Point(123, 93);
             txtIssueRate.Name = "txtIssueRate";
             txtIssueRate.ReadOnly = true;
-            txtIssueRate.Size = new Size(114, 27);
+            txtIssueRate.Size = new Size(100, 23);
             txtIssueRate.TabIndex = 4;
             // 
             // txtOneCycle
             // 
-            txtOneCycle.Location = new Point(139, 68);
-            txtOneCycle.Margin = new Padding(3, 4, 3, 4);
+            txtOneCycle.Location = new Point(122, 51);
             txtOneCycle.Name = "txtOneCycle";
             txtOneCycle.ReadOnly = true;
-            txtOneCycle.Size = new Size(114, 27);
+            txtOneCycle.Size = new Size(100, 23);
             txtOneCycle.TabIndex = 3;
             // 
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(34, 181);
+            label8.Location = new Point(30, 136);
             label8.Name = "label8";
-            label8.Size = new Size(44, 20);
+            label8.Size = new Size(36, 15);
             label8.TabIndex = 2;
             label8.Text = "Ticks:";
             // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(29, 124);
+            label7.Location = new Point(25, 93);
             label7.Name = "label7";
-            label7.Size = new Size(78, 20);
+            label7.Size = new Size(62, 15);
             label7.TabIndex = 1;
             label7.Text = "Issue Rate:";
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(29, 69);
+            label6.Location = new Point(25, 52);
             label6.Name = "label6";
-            label6.Size = new Size(80, 20);
+            label6.Size = new Size(66, 15);
             label6.TabIndex = 0;
             label6.Text = "One-Cycle:";
             // 
             // load_file
             // 
-            load_file.Location = new Point(15, 313);
-            load_file.Margin = new Padding(3, 4, 3, 4);
+            load_file.Location = new Point(13, 235);
             load_file.Name = "load_file";
-            load_file.Size = new Size(123, 39);
+            load_file.Size = new Size(108, 29);
             load_file.TabIndex = 5;
             load_file.Text = "Alege Fisier";
             load_file.UseVisualStyleBackColor = true;
             // 
             // start_simulation
             // 
-            start_simulation.Location = new Point(18, 415);
-            start_simulation.Margin = new Padding(3, 4, 3, 4);
+            start_simulation.Location = new Point(16, 311);
             start_simulation.Name = "start_simulation";
-            start_simulation.Size = new Size(120, 83);
+            start_simulation.Size = new Size(105, 62);
             start_simulation.TabIndex = 6;
             start_simulation.Text = "Start Simulare";
             start_simulation.UseVisualStyleBackColor = true;
             // 
             // exit
             // 
-            exit.Location = new Point(18, 520);
-            exit.Margin = new Padding(3, 4, 3, 4);
+            exit.Location = new Point(16, 390);
             exit.Name = "exit";
-            exit.Size = new Size(120, 39);
+            exit.Size = new Size(105, 29);
             exit.TabIndex = 7;
             exit.Text = "Exit";
             exit.UseVisualStyleBackColor = true;
+            exit.Click += exit_Click;
             // 
             // loadedFileName
             // 
-            loadedFileName.Location = new Point(21, 365);
-            loadedFileName.Margin = new Padding(3, 4, 3, 4);
+            loadedFileName.Location = new Point(18, 274);
             loadedFileName.Name = "loadedFileName";
             loadedFileName.ReadOnly = true;
-            loadedFileName.Size = new Size(114, 27);
+            loadedFileName.Size = new Size(100, 23);
             loadedFileName.TabIndex = 8;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(852, 627);
+            ClientSize = new Size(746, 470);
             Controls.Add(loadedFileName);
             Controls.Add(exit);
             Controls.Add(start_simulation);
@@ -609,7 +593,6 @@
             Controls.Add(groupBox1);
             Controls.Add(simulator_paramaters);
             Controls.Add(label1);
-            Margin = new Padding(3, 4, 3, 4);
             Name = "Form1";
             Text = "Simulator Cache";
             simulator_paramaters.ResumeLayout(false);

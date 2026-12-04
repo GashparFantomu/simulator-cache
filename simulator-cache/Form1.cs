@@ -13,8 +13,10 @@ namespace simulator_cache
 
         }
 
-        protected void configureInitInterface(){
+        protected void configureInitInterface()
+        {
             cbInstructionCacheBlockSize.Enabled = false;
+            cbInstructionCacheBlockSize.Text = cbFetchRate.Text;
 
             cbFetchRate.SelectedIndexChanged += onFetchRateChange;
             start_simulation.Click += onPressStartSimulation;
@@ -47,7 +49,12 @@ namespace simulator_cache
 
             //asta doar iti face un popup care iti zice ce parametrii ai setat, ca sa vezi daca ii citeste corect
             //e temporar tho, o sa fie inlocuit cu logica de simulare (de aici dam drumnul la simulare), nu o sa iti mai dea popup-ul ala
-            MessageBox.Show("parametrii: FR = " + parametriSimulare.FetchRate +", SizeIC = " + parametriSimulare.SizeIC);
+            MessageBox.Show("parametrii: FR = " + parametriSimulare.FetchRate + ", SizeIC = " + parametriSimulare.SizeIC);
+        }
+
+        private void exit_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
